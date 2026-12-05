@@ -2,15 +2,15 @@
 
 <sup>[English](../../README.md)</sup>
 
-[bitwasm-signer](https://github.com/bitwasm-project/bitwasm-signer) の parser / signer WASM を使うAndroid / iOSの署名アプリです。初めの設定ではアプリは鍵を持たず、署名のたびに読み込み、使い終わったら消します。
+[bitwasm-signer](https://github.com/habakan/bitwasm-signer) の parser / signer WASM を使うAndroid / iOSの署名アプリです。初めの設定ではアプリは鍵を持たず、署名のたびに読み込み、使い終わったら消します。
 
-**[使い方ガイドを読む](https://bitwasm-project.github.io/bit-hanko/docs/ja/)**: 鍵の作成から取引の署名まで、署名アプリの準備と使い方を、横で動くブラウザ版のデモと一緒に説明しています。
+**[使い方ガイドを読む](https://habakan.github.io/bit-hanko/docs/ja/)**: 鍵の作成から取引の署名まで、署名アプリの準備と使い方を、横で動くブラウザ版のデモと一緒に説明しています。
 
-**[ブラウザでテストネットのデモを試す](https://bitwasm-project.github.io/bit-hanko/)** · **[USBで入れる](https://bitwasm-project.github.io/bit-hanko/install/)**
+**[ブラウザでテストネットのデモを試す](https://habakan.github.io/bit-hanko/)** · **[USBで入れる](https://habakan.github.io/bit-hanko/install/)**
 
-iPhoneでは、Safariで[Webアプリ](https://bitwasm-project.github.io/bit-hanko/app/)を開いてホーム画面に追加すると、オフラインで動きます。[設定方法](https://bitwasm-project.github.io/bit-hanko/docs/ja/quickstart/ios-pages)を参照してください。
+iPhoneでは、Safariで[Webアプリ](https://habakan.github.io/bit-hanko/app/)を開いてホーム画面に追加すると、オフラインで動きます。[設定方法](https://habakan.github.io/bit-hanko/docs/ja/quickstart/ios-pages)を参照してください。
 
-> **注意:** 実験的なソフトウェアです。監査を受けておらず、無保証です。使用によって生じた資金の損失やその他の損害について、作者は責任を負いません。使う場合は少額にとどめてください。使い方ごとに何から守れるかは、[ガイドの最初のページ](https://bitwasm-project.github.io/bit-hanko/docs/ja/#threats)にまとめています。
+> **注意:** 実験的なソフトウェアです。監査を受けておらず、無保証です。使用によって生じた資金の損失やその他の損害について、作者は責任を負いません。使う場合は少額にとどめてください。使い方ごとに何から守れるかは、[ガイドの最初のページ](https://habakan.github.io/bit-hanko/docs/ja/#threats)にまとめています。
 
 ## 画面
 
@@ -58,7 +58,7 @@ Android（Android 10）とiOSシミュレーターの画面です。テストネ
 
 ## 署名専用機にする
 
-Android では、Signer Lockdown（`lockdown/`）で工場出荷リセットした端末を署名専用機にできます。ようこそ画面でリリースの QR を読むか、端末をネットワークにつながずに[導入ページ](https://bitwasm-project.github.io/bit-hanko/install/)から USB で入れます。同じページで、Lockdown なしで署名アプリだけを入れることもできます。署名アプリを入れ、SIM を抜いた端末の Wi-Fi と Bluetooth の設定を固定し、USB デバッグ・アプリやアカウントの追加を禁止し、署名に要らないアプリを隠します。署名アプリの更新は SD カードか、PC との USB 接続でできます。詳しくは[lockdown.md](lockdown.md)にまとめています。
+Android では、Signer Lockdown（`lockdown/`）で工場出荷リセットした端末を署名専用機にできます。ようこそ画面でリリースの QR を読むか、端末をネットワークにつながずに[導入ページ](https://habakan.github.io/bit-hanko/install/)から USB で入れます。同じページで、Lockdown なしで署名アプリだけを入れることもできます。署名アプリを入れ、SIM を抜いた端末の Wi-Fi と Bluetooth の設定を固定し、USB デバッグ・アプリやアカウントの追加を禁止し、署名に要らないアプリを隠します。署名アプリの更新は SD カードか、PC との USB 接続でできます。詳しくは[lockdown.md](lockdown.md)にまとめています。
 
 ## WASM
 
@@ -138,7 +138,7 @@ release鍵を変えると上書きインストールできず、アンインス�
 
 ## ブラウザ版のデモ
 
-https://bitwasm-project.github.io/bit-hanko/ で試せます（`main`からGitHub Actionsで公開）。
+https://habakan.github.io/bit-hanko/ で試せます（`main`からGitHub Actionsで公開）。
 
 iOSと同じエンジン(`wasmi_host.rs`)をwasm32向けにビルドし、ページの中で動かします。Webアプリと同じコードで、テストネットだけです。テスト用の鍵、アドレス、取引を`src/web/demo-inject.ts`から足しています。ページはオンラインで、オフラインの確認もないので、本物のシードは入力しないでください。新しいウォレットを作る流れ(ウォークスルー、サイコロ、書き写し、確認のクイズ)も試せます。作った単語はネットにつながったブラウザで作った本物のBIP39の単語なので、単語を表示する画面にはデモである旨を大きく表示します。ネットにつながった端末で動くので、本物の鍵やお金には使わないでください。
 
@@ -151,7 +151,7 @@ pnpm build:web   # dist-web に出力
 
 ## ドキュメント
 
-`docs/`(英語)と `docs/ja/`(日本語)のMarkdownを、VitePressで https://bitwasm-project.github.io/bit-hanko/docs/ に公開しています。フロントマターに `demo:` があるページは、右の欄にブラウザ版のデモを出します。`demo:` には節のIDと押すボタンを書き、その節までスクロールするとスマホがその画面に進みます(`docs/ja/index.md` を参照)。
+`docs/`(英語)と `docs/ja/`(日本語)のMarkdownを、VitePressで https://habakan.github.io/bit-hanko/docs/ に公開しています。フロントマターに `demo:` があるページは、右の欄にブラウザ版のデモを出します。`demo:` には節のIDと押すボタンを書き、その節までスクロールするとスマホがその画面に進みます(`docs/ja/index.md` を参照)。
 
 ```sh
 pnpm dev:docs    # デモは公開中のサイトのものを使う

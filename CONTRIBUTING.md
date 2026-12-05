@@ -2,13 +2,13 @@
 
 ## Before you start
 
-Read [README.md](README.md) for what this is, [the guide](https://bitwasm-project.github.io/bit-hanko/docs/) for how it is used, [docs/security.md](docs/security.md) for what is protected where, and [docs/roadmap.md](docs/roadmap.md) for what is planned.
+Read [README.md](README.md) for what this is, [the guide](https://habakan.github.io/bit-hanko/docs/) for how it is used, [docs/security.md](docs/security.md) for what is protected where, and [docs/roadmap.md](docs/roadmap.md) for what is planned.
 
 **Security problems do not go in issues.** See [SECURITY.md](SECURITY.md).
 
-The signing modules (`parser.wasm`, `signer.wasm`) are built in [bitwasm-signer](https://github.com/bitwasm-project/bitwasm-signer). A bug in what they decide belongs there; this repository is the apps, the web app, Signer Lockdown, the installer page and the docs.
+The signing modules (`parser.wasm`, `signer.wasm`) are built in [bitwasm-signer](https://github.com/habakan/bitwasm-signer). A bug in what they decide belongs there; this repository is the apps, the web app, Signer Lockdown, the installer page and the docs.
 
-Issues labelled [good first issue](https://github.com/bitwasm-project/bit-hanko/labels/good%20first%20issue) are small and self-contained.
+Issues labelled [good first issue](https://github.com/habakan/bit-hanko/labels/good%20first%20issue) are small and self-contained.
 
 ## Language
 

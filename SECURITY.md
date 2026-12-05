@@ -5,7 +5,7 @@
 **Please do not report security vulnerabilities through public GitHub issues.**
 
 Use GitHub's private vulnerability reporting on this repository
-([Security → Report a vulnerability](https://github.com/bitwasm-project/bit-hanko/security/advisories/new)).
+([Security → Report a vulnerability](https://github.com/habakan/bit-hanko/security/advisories/new)).
 Maintainer's public key, for encrypting a report: https://github.com/habakan.gpg
 
 We aim to acknowledge a report within one week and to publish a fix within 90 days.
@@ -25,8 +25,8 @@ If you do not hear back within a week, open a public issue that says only that y
 
 In scope: this repository — the apps, the web app, the browser demo, Signer Lockdown and the installer page.
 
-Problems in what `parser.wasm` or `signer.wasm` decide belong to [bitwasm-signer](https://github.com/bitwasm-project/bitwasm-signer/security/advisories/new).
+Problems in what `parser.wasm` or `signer.wasm` decide belong to [bitwasm-signer](https://github.com/habakan/bitwasm-signer/security/advisories/new).
 
-What each setup can and cannot protect against is in [the guide](https://bitwasm-project.github.io/bit-hanko/docs/#threats) and [docs/security.md](docs/security.md). A limit documented there is not a vulnerability; a concrete way to exploit one still is.
+What each setup can and cannot protect against is in [the guide](https://habakan.github.io/bit-hanko/docs/#threats) and [docs/security.md](docs/security.md). A limit documented there is not a vulnerability; a concrete way to exploit one still is.
 
 This project has **not been audited**. Do not use it with funds you cannot afford to lose.
