@@ -2,15 +2,15 @@
 
 <sup>[日本語](docs/ja/README.md)</sup>
 
-An Android / iOS signing app built on the [bitwasm-signer](https://github.com/bitwasm-project/bitwasm-signer) parser and signer WASM modules. By default the app keeps no key: it loads the key for each signing and erases it when you are done.
+An Android / iOS signing app built on the [bitwasm-signer](https://github.com/habakan/bitwasm-signer) parser and signer WASM modules. By default the app keeps no key: it loads the key for each signing and erases it when you are done.
 
-**[Read the guide](https://bitwasm-project.github.io/bit-hanko/docs/)**: how to set up and use the signer, from making a key to signing a transaction, with the browser demo running beside the text.
+**[Read the guide](https://habakan.github.io/bit-hanko/docs/)**: how to set up and use the signer, from making a key to signing a transaction, with the browser demo running beside the text.
 
-**[Try the testnet demo in your browser](https://bitwasm-project.github.io/bit-hanko/)** · **[Install over USB](https://bitwasm-project.github.io/bit-hanko/install/)**
+**[Try the testnet demo in your browser](https://habakan.github.io/bit-hanko/)** · **[Install over USB](https://habakan.github.io/bit-hanko/install/)**
 
-On an iPhone, open the [web app](https://bitwasm-project.github.io/bit-hanko/app/) in Safari and add it to the Home Screen; it then runs offline. See [the setup guide](https://bitwasm-project.github.io/bit-hanko/docs/quickstart/ios-pages).
+On an iPhone, open the [web app](https://habakan.github.io/bit-hanko/app/) in Safari and add it to the Home Screen; it then runs offline. See [the setup guide](https://habakan.github.io/bit-hanko/docs/quickstart/ios-pages).
 
-> **Warning:** This is experimental software. It has not been audited and comes with no warranty. The author is not responsible for lost funds or any other damage from using it. Keep amounts small. What each setup protects against is on [the first page of the guide](https://bitwasm-project.github.io/bit-hanko/docs/#threats).
+> **Warning:** This is experimental software. It has not been audited and comes with no warranty. The author is not responsible for lost funds or any other damage from using it. Keep amounts small. What each setup protects against is on [the first page of the guide](https://habakan.github.io/bit-hanko/docs/#threats).
 
 ## Screenshots
 
@@ -58,7 +58,7 @@ Keyboard learning and autofill are covered in [docs/faq.md](docs/faq.md).
 
 ## A phone that only signs
 
-On Android, Signer Lockdown (`lockdown/`) makes a factory-reset phone a dedicated signer. Scan the QR code from a release on the welcome screen, or install it over USB from the [installer page](https://bitwasm-project.github.io/bit-hanko/install/) to keep the phone off every network. The same page can also install just the signer, without Lockdown. It installs the signer, locks the Wi-Fi and Bluetooth settings of a phone with no SIM card, blocks USB debugging, new apps and accounts, hides apps the signer does not need, and updates the signer from an SD card or a PC over USB. See [docs/lockdown.md](docs/lockdown.md).
+On Android, Signer Lockdown (`lockdown/`) makes a factory-reset phone a dedicated signer. Scan the QR code from a release on the welcome screen, or install it over USB from the [installer page](https://habakan.github.io/bit-hanko/install/) to keep the phone off every network. The same page can also install just the signer, without Lockdown. It installs the signer, locks the Wi-Fi and Bluetooth settings of a phone with no SIM card, blocks USB debugging, new apps and accounts, hides apps the signer does not need, and updates the signer from an SD card or a PC over USB. See [docs/lockdown.md](docs/lockdown.md).
 
 ## WASM
 
@@ -138,7 +138,7 @@ With a different release key the app cannot be installed over the old one, and u
 
 ## Browser demo
 
-Try it at https://bitwasm-project.github.io/bit-hanko/ (deployed from `main` by GitHub Actions).
+Try it at https://habakan.github.io/bit-hanko/ (deployed from `main` by GitHub Actions).
 
 The same engine as iOS (`wasmi_host.rs`) is built for wasm32 and runs inside the page. It is the web app's code, testnet only, with a test key, address and transaction added from `src/web/demo-inject.ts`. Never enter a real seed: the page is online and has no offline check. The new wallet flow (walkthrough, dice, write-down and quiz) can be tried too; the words it makes are real BIP39 words made in a connected browser, so every screen showing them is stamped as a demo. It runs on a device that is online, so never use it with real keys or funds.
 
@@ -151,7 +151,7 @@ To try signing, scan a QR from a wallet app with the camera, or use the test tra
 
 ## Documentation
 
-The Markdown in `docs/` (English) and `docs/ja/` (Japanese) is published with VitePress at https://bitwasm-project.github.io/bit-hanko/docs/. A page with `demo:` in its frontmatter shows the browser demo in the right column; it maps section ids to the buttons to tap, so the phone moves to that screen when the section scrolls into view (see `docs/index.md`).
+The Markdown in `docs/` (English) and `docs/ja/` (Japanese) is published with VitePress at https://habakan.github.io/bit-hanko/docs/. A page with `demo:` in its frontmatter shows the browser demo in the right column; it maps section ids to the buttons to tap, so the phone moves to that screen when the section scrolls into view (see `docs/index.md`).
 
 ```sh
 pnpm dev:docs    # the demo comes from the published site

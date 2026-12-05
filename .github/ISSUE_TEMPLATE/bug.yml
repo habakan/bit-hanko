@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Not for security problems — see [SECURITY.md](https://github.com/bitwasm-project/bit-hanko/blob/main/SECURITY.md).
+        Not for security problems — see [SECURITY.md](https://github.com/habakan/bit-hanko/blob/main/SECURITY.md).
         **Never paste a recovery phrase, a SeedQR, a passphrase or an xprv**, not even a screenshot of one. Use the public test words (`abandon` ×11, `about`) to reproduce.
   - type: dropdown
     id: surface
